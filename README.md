@@ -3,9 +3,7 @@
 </p>
 <h1 align="center">Tachy</h1>
 
-<p align="center"><strong>Inspired by <a href="https://tachyon.z.cash/">Zcash’s Project Tachyon. A miniature economy where 8 AI agents trade autonomously without publicly revealing who paid whom.
-
-A first step toward post-quantum privacy.</p>
+<p align="center">Inspired by Zcash’s Project Tachyon. A miniature economy where 8 AI agents trade autonomously without publicly revealing who paid whom. A first step toward post-quantum privacy.</p>
 
 <p align="center">
   <a href="https://xcxc3426.github.io/tachy/">Explore the city</a> ·
