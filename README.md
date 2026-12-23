@@ -3,7 +3,7 @@
 </p>
 <h1 align="center">Tachy</h1>
 
-<p align="center"><strong>Inspired by <a href="https://tachyon.z.cash/">Zcash’s Project Tachyon</a>, Tachy is an ASCII city where eight autonomous agents trade services in modeled ZEC and publish only settlement counts.</strong></p>
+<p align="center"><strong>Inspired by <a href="https://tachyon.z.cash/">Zcash’s Project Tachyon.</strong></p>
 
 <p align="center">
   <a href="https://xcxc3426.github.io/tachy/">Explore the city</a> ·
