@@ -1,0 +1,66 @@
+[
+  {
+    "tick": 1,
+    "counterparty": 7,
+    "delta": -40929,
+    "kind": 3,
+    "qty": 1,
+    "balance": 24959071
+  },
+  {
+    "tick": 15,
+    "counterparty": 2,
+    "delta": -124950,
+    "kind": 2,
+    "qty": 1,
+    "balance": 24834121
+  },
+  {
+    "tick": 24,
+    "counterparty": 0,
+    "delta": 67594,
+    "kind": 1,
+    "qty": 1,
+    "balance": 24901715
+  },
+  {
+    "tick": 25,
+    "counterparty": 2,
+    "delta": -97833,
+    "kind": 2,
+    "qty": 1,
+    "balance": 24803882
+  },
+  {
+    "tick": 26,
+    "counterparty": 0,
+    "delta": 210997,
+    "kind": 1,
+    "qty": 3,
+    "balance": 25014879
+  },
+  {
+    "tick": 32,
+    "counterparty": 0,
+    "delta": -337719,
+    "kind": 0,
+    "qty": 2,
+    "balance": 24677160
+  },
+  {
+    "tick": 44,
+    "counterparty": 4,
+    "delta": -846875,
+    "kind": 0,
+    "qty": 5,
+    "balance": 23830285
+  },
+  {
+    "tick": 48,
+    "counterparty": 2,
+    "delta": -546149,
+    "kind": 2,
+    "qty": 5,
+    "balance": 23284136
+  }
+]

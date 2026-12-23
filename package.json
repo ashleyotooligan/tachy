@@ -1,0 +1,17 @@
+{
+  "name": "tachy-market",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A miniature market for autonomous agents, inspired by Zcash's Project Tachyon.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check",
+    "market": "node scripts/run.mjs",
+    "experiment": "node experiments/compare.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}
